@@ -1,0 +1,93 @@
+[
+  {
+    "id": 1772048649640,
+    "name": "Rohit Kanade",
+    "email": "rohitgkanade642@gmail.com",
+    "password": "$2a$10$3f6ZUoW2n2vo7ZjvXXDG9OWrPDrk3/t2L0.ORcl6L0RsfHANVeBm.",
+    "userType": "jobseeker",
+    "title": "Full-stack Web developer",
+    "skills": "Web-development,React.js,Python,Java,C(Programming ))",
+    "company": "",
+    "industry": "",
+    "website": "",
+    "createdAt": "2026-02-25T19:44:09.640Z"
+  },
+  {
+    "id": 1772048700001,
+    "name": "TechCorp Hiring",
+    "email": "careers@techcorp.com",
+    "password": "$2a$10$3f6ZUoW2n2vo7ZjvXXDG9OWrPDrk3/t2L0.ORcl6L0RsfHANVeBm.",
+    "userType": "employer",
+    "title": "",
+    "skills": "",
+    "company": "TechCorp Inc",
+    "industry": "Technology",
+    "website": "https://techcorp.com",
+    "createdAt": "2026-02-26T08:00:00.000Z"
+  },
+  {
+    "id": 1772048700002,
+    "name": "InnovateLabs HR",
+    "email": "hr@innovatelabs.com",
+    "password": "$2a$10$3f6ZUoW2n2vo7ZjvXXDG9OWrPDrk3/t2L0.ORcl6L0RsfHANVeBm.",
+    "userType": "employer",
+    "title": "",
+    "skills": "",
+    "company": "InnovateLabs",
+    "industry": "Artificial Intelligence",
+    "website": "https://innovatelabs.ai",
+    "createdAt": "2026-02-26T08:15:00.000Z"
+  },
+  {
+    "id": 1772048700003,
+    "name": "CloudNet Recruitment",
+    "email": "jobs@cloudnet.io",
+    "password": "$2a$10$3f6ZUoW2n2vo7ZjvXXDG9OWrPDrk3/t2L0.ORcl6L0RsfHANVeBm.",
+    "userType": "employer",
+    "title": "",
+    "skills": "",
+    "company": "CloudNet Systems",
+    "industry": "Cloud Computing",
+    "website": "https://cloudnet.io",
+    "createdAt": "2026-02-26T08:30:00.000Z"
+  },
+  {
+    "id": 1772048700004,
+    "name": "DataVision Careers",
+    "email": "recruit@datavision.com",
+    "password": "$2a$10$3f6ZUoW2n2vo7ZjvXXDG9OWrPDrk3/t2L0.ORcl6L0RsfHANVeBm.",
+    "userType": "employer",
+    "title": "",
+    "skills": "",
+    "company": "DataVision Analytics",
+    "industry": "Data Science",
+    "website": "https://datavision.com",
+    "createdAt": "2026-02-26T08:45:00.000Z"
+  },
+  {
+    "id": 1772048700005,
+    "name": "DesignStudio Jobs",
+    "email": "apply@designstudio.co",
+    "password": "$2a$10$3f6ZUoW2n2vo7ZjvXXDG9OWrPDrk3/t2L0.ORcl6L0RsfHANVeBm.",
+    "userType": "employer",
+    "title": "",
+    "skills": "",
+    "company": "DesignStudio Pro",
+    "industry": "Design & Creative",
+    "website": "https://designstudio.pro",
+    "createdAt": "2026-02-26T09:00:00.000Z"
+  },
+  {
+    "id": 1772050610636,
+    "name": "TestSeeker",
+    "email": "testseeker@example.com",
+    "password": "$2a$10$cwlYvZ9vkqosHQApUF1oUeHyRHDuxY2xNF/HRcm0SHTO5kLPe/5em",
+    "userType": "jobseeker",
+    "title": "Developer",
+    "skills": "JavaScript,React",
+    "company": "",
+    "industry": "",
+    "website": "",
+    "createdAt": "2026-02-25T20:16:50.636Z"
+  }
+]

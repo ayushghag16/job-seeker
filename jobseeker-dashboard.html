@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Seeker Dashboard - JobHub</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>🚀 JobHub</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><span id="userName" class="welcome-text">Welcome!</span></li>
+                <li><a href="#" class="btn-logout">Logout</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="dashboard-container">
+        <div class="sidebar">
+            <ul class="sidebar-menu">
+                <li><a href="#profile" class="menu-active">📋 Profile</a></li>
+                <li><a href="#applications">📄 Applications</a></li>
+                <li><a href="job-listings.html">🔍 Browse Jobs</a></li>
+                <li><a href="#saved-jobs">⭐ Saved Jobs</a></li>
+            </ul>
+        </div>
+
+        <div class="main-content">
+            <!-- Profile Section -->
+            <section id="profile" class="dashboard-section">
+                <h2>My Profile</h2>
+                <div class="profile-card">
+                    <div class="profile-header">
+                        <h3 id="profileName">Loading...</h3>
+                        <p id="profileTitle">Professional Title</p>
+                    </div>
+                    <div class="profile-info">
+                        <p><strong>Email:</strong> <span id="profileEmail">Loading...</span></p>
+                        <p><strong>Skills:</strong> <span id="profileSkills">Loading...</span></p>
+                    </div>
+                    <button class="btn btn-primary" onclick="editProfile()">Edit Profile</button>
+                </div>
+            </section>
+
+            <!-- Applications Section -->
+            <section id="applications" class="dashboard-section" style="display: none;">
+                <h2>My Applications</h2>
+                <div id="applicationsList" class="applications-list">
+                    <p class="loading">Loading applications...</p>
+                </div>
+            </section>
+
+            <!-- Saved Jobs Section -->
+            <section id="saved-jobs" class="dashboard-section" style="display: none;">
+                <h2>Saved Jobs</h2>
+                <div id="savedJobsList" class="jobs-list">
+                    <p class="loading">Loading saved jobs...</p>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Edit Profile Modal -->
+    <div id="profileModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Edit Profile</h2>
+            <form id="profileForm">
+                <div class="form-group">
+                    <label for="editTitle">Professional Title</label>
+                    <input type="text" id="editTitle" required>
+                </div>
+                <div class="form-group">
+                    <label for="editSkills">Skills (comma separated)</label>
+                    <textarea id="editSkills" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Save Changes</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

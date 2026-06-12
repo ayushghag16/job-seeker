@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Listings - JobHub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>🚀 JobHub</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="jobseeker-dashboard.html">Dashboard</a></li>
+                <li><a href="#" class="btn-logout">Logout</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="search-section">
+            <h2>Find Your Next Opportunity</h2>
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Job title, skills, or company...">
+                <select id="locationFilter">
+                    <option value="">All Locations</option>
+                    <option value="Remote">Remote</option>
+                    <option value="New York">New York</option>
+                    <option value="San Francisco">San Francisco</option>
+                    <option value="London">London</option>
+                    <option value="Toronto">Toronto</option>
+                </select>
+                <select id="typeFilter">
+                    <option value="">All Types</option>
+                    <option value="Full-time">Full-time</option>
+                    <option value="Part-time">Part-time</option>
+                    <option value="Contract">Contract</option>
+                    <option value="Temporary">Temporary</option>
+                </select>
+                <button class="btn btn-primary" onclick="filterJobs()">Search</button>
+            </div>
+        </div>
+
+        <div class="listings-container">
+            <div id="jobsList" class="jobs-list">
+                <p class="loading">Loading jobs...</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="jobModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/jobs.js"></script>
+</body>
+</html>

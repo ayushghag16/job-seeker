@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employer Dashboard - JobHub</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>🚀 JobHub</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><span id="companyName" class="welcome-text">Welcome!</span></li>
+                <li><a href="#" class="btn-logout">Logout</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="dashboard-container">
+        <div class="sidebar">
+            <ul class="sidebar-menu">
+                <li><a href="#company" class="menu-active">🏢 Company Profile</a></li>
+                <li><a href="#jobs">💼 Posted Jobs</a></li>
+                <li><a href="#applicants">👥 Applications</a></li>
+                <li><a href="post-job.html">➕ Post New Job</a></li>
+            </ul>
+        </div>
+
+        <div class="main-content">
+            <!-- Company Profile Section -->
+            <section id="company" class="dashboard-section">
+                <h2>Company Profile</h2>
+                <div class="profile-card">
+                    <div class="profile-header">
+                        <h3 id="companyTitle">Loading...</h3>
+                        <p id="companyIndustry">Industry</p>
+                    </div>
+                    <div class="profile-info">
+                        <p><strong>Email:</strong> <span id="companyEmail">Loading...</span></p>
+                        <p><strong>Website:</strong> <span id="companyWebsite">Loading...</span></p>
+                    </div>
+                    <button class="btn btn-primary" onclick="editCompany()">Edit Company</button>
+                </div>
+            </section>
+
+            <!-- Posted Jobs Section -->
+            <section id="jobs" class="dashboard-section" style="display: none;">
+                <h2>Posted Jobs</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h4>Active Jobs</h4>
+                        <p id="activeJobsCount" class="stat-number">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <h4>Total Applications</h4>
+                        <p id="totalApplicationsCount" class="stat-number">0</p>
+                    </div>
+                </div>
+                <div id="jobsList" class="jobs-list">
+                    <p class="loading">Loading jobs...</p>
+                </div>
+            </section>
+
+            <!-- Applicants Section -->
+            <section id="applicants" class="dashboard-section" style="display: none;">
+                <h2>Job Applications</h2>
+                <div id="applicantsList" class="applicants-list">
+                    <p class="loading">Loading applications...</p>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Edit Company Modal -->
+    <div id="companyModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Edit Company Profile</h2>
+            <form id="companyForm">
+                <div class="form-group">
+                    <label for="editCompanyName">Company Name</label>
+                    <input type="text" id="editCompanyName" required>
+                </div>
+                <div class="form-group">
+                    <label for="editIndustry">Industry</label>
+                    <input type="text" id="editIndustry" required>
+                </div>
+                <div class="form-group">
+                    <label for="editWebsite">Website</label>
+                    <input type="url" id="editWebsite" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Save Changes</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
